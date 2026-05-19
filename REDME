@@ -1,7 +1,0 @@
-# 🧠 Brain Tumor Detection using CNN
-
-This notebook demonstrates how to build a Convolutional Neural Network (CNN) in TensorFlow & Keras 
-to detect brain tumors from MRI scans.  
-The model classifies images into two categories:
-- ✅ No Tumor
-- ⚠️ Tumor Detected
